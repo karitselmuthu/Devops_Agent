@@ -1,5 +1,11 @@
 # DevOps Agents Platform
 
+[![CI](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/ci.yml)
+[![Deploy AWS](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/deploy.yml/badge.svg)](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/deploy.yml)
+[![Verify AWS OIDC](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/verify-oidc.yml/badge.svg)](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/verify-oidc.yml)
+
+
+
 A Python platform for coordinating code proposals, security scans, CI/CD releases,
 AWS infrastructure changes, and post-release monitoring. FastAPI exposes the API;
 PostgreSQL stores workflows; Amazon SQS carries tasks between independent workers.
