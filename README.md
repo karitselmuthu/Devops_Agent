@@ -1,5 +1,5 @@
 # DevOps Agents Platform
-[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Devops_Agent?style=flat-square)](https://github.com/karitselmuthu/Devops_Agent/languages)
+**Languages:** [![Python 88.9%](https://img.shields.io/badge/Python-88.9%25-3776AB?style=flat-square)](https://github.com/karitselmuthu/Devops_Agent/languages) [![JavaScript 6.9%](https://img.shields.io/badge/JavaScript-6.9%25-F7DF1E?style=flat-square)](https://github.com/karitselmuthu/Devops_Agent/languages) [![HTML 3.9%](https://img.shields.io/badge/HTML-3.9%25-E34F26?style=flat-square)](https://github.com/karitselmuthu/Devops_Agent/languages) [![Dockerfile 0.4%](https://img.shields.io/badge/Dockerfile-0.4%25-2496ED?style=flat-square)](https://github.com/karitselmuthu/Devops_Agent/languages)
 
 [![CI](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/ci.yml)
 [![Deploy AWS](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/deploy.yml/badge.svg)](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/deploy.yml)
