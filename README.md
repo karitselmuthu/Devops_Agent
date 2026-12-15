@@ -1,4 +1,5 @@
 # DevOps Agents Platform
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Devops_Agent?style=flat-square)](https://github.com/karitselmuthu/Devops_Agent/languages)
 
 [![CI](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/ci.yml)
 [![Deploy AWS](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/deploy.yml/badge.svg)](https://github.com/karitselmuthu/Devops_Agent/actions/workflows/deploy.yml)
